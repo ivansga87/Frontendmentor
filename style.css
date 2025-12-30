@@ -1,0 +1,194 @@
+/* ## Colors
+
+### Primary
+
+Blue 600: hsl(185, 75%, 39%)
+Navy 950: hsl(229, 23%, 23%)
+Gray 500: hsl(227, 10%, 46%)
+
+### Neutral
+
+Gray 100: hsl(225, 10%, 92%)
+
+## Typography
+
+### Body Copy
+
+- Font size (name and stats): 18px
+
+### Font
+
+- Family: [Kumbh Sans](https://fonts.google.com/specimen/Kumbh+Sans)
+- Weights: 400, 700   */
+
+
+/* hsl(185, 75%, 39%); */
+
+
+/* GLOBAL STYLE */
+* {
+    font-family: "Kumbh Sans", sans-serif;
+    font-optical-sizing: auto;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+/* BACKGROUND SECTION */
+body {
+    display: flex;
+    justify-content: center;
+    background-color: hsl(185, 75%, 39%);
+    flex-direction: column;
+    align-items: center;
+    font-size: 1rem;
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+.bg-image {
+    background:
+        url('images/bg-pattern-top.svg'),
+        url('images/bg-pattern-bottom.svg');
+    background-repeat: no-repeat;
+    width: 100%;
+    max-width: 1500px;
+    background-size: 40%;
+    background-color: hsl(185, 75%, 39%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-position: left 8% top 15%, top 100% right 10%;
+    margin: 0 auto;
+}
+
+
+/* CARD SECTION*/
+.card-container {
+    display: flex;
+    justify-content: center;
+    height: auto;
+    min-height: 400px;
+    width: 100%;
+    max-width: 400px;
+    padding: .5rem;
+    min-width: 310px;
+
+
+
+
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    box-shadow: 0 0 2.5rem hsl(227, 10%, 46%);
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: whitesmoke;
+    width: 100%;
+    max-width: 350px;
+    position: relative;
+}
+
+.bg-pattern-card-svg img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+
+
+.image-victor img {
+    width: 6.25rem;
+    height: 6.25rem;
+    clip-path: circle(50%);
+    object-fit: cover;
+    position: relative;
+    top: -3rem;
+    border-radius: 50%;
+    border: .3125rem solid white;
+    margin: 0 auto;
+
+}
+
+.name,
+.stat-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.name {
+    position: relative;
+    top: -2.5rem;
+    display: flex;
+    justify-content: center;
+    gap: .5rem;
+}
+
+.age {
+    font-weight: 400;
+    font-size: 1.25rem;
+    line-height: 1.25;
+}
+
+
+.location {
+    position: relative;
+    font-size: 16px;
+    font-weight: 400;
+    top: -25px;
+
+}
+
+.location::after {
+    /*ADDS A LINE UNDER THE LOCATION*/
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: .25px;
+    background: hsl(227, 10%, 46%);
+    bottom: -2.5rem;
+}
+
+.stat-value {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 3.75rem;
+    margin-top: 2.5rem;
+
+
+
+}
+
+.stat-name {
+    display: flex;
+    justify-content: center;
+    gap: 5rem;
+    font-size: .75rem;
+    font-weight: 400;
+    margin-bottom: .5rem;
+
+
+}
+
+.number-followers {
+    position: relative;
+    left: 1rem;
+}
+
+.number-photos {
+    position: relative;
+    left: -.5rem;
+}
+
+.likes {
+    position: relative;
+    left: -.5rem;
+}
